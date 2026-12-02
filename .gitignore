@@ -27,3 +27,4 @@ app/src/main/assets/wallpapers/*
 # Companion pairing material must stay outside source control.
 tv-pairing.txt
 companion-state/
+*.jks
